@@ -1,0 +1,26 @@
+
+# Barcode Response Invalid Exception
+
+## Structure
+
+`BarcodeResponseInvalidException`
+
+## Fields
+
+| Name | Type | Tags | Description | Getter | Setter |
+|  --- | --- | --- | --- | --- | --- |
+| `Errors` | [`List<BarcodeError>`](../../doc/models/barcode-error.md) | Optional | A list of errors. See [Error codes](https://developer.postnl.nl/docs/#/http/reference-data/error-codes) for possible values. | List<BarcodeError> getErrors() | setErrors(List<BarcodeError> errors) |
+
+## Example (as JSON)
+
+```json
+{
+  "errors": [
+    {
+      "ErrorMsg": "ErrorMsg2",
+      "ErrorNumber": "ErrorNumber0"
+    }
+  ]
+}
+```
+
